@@ -1,0 +1,22 @@
+[
+  {
+    "path": "01_codex_setting_step_by_step.md",
+    "title": "Codex Setting Step-by-Step",
+    "description": "설치부터 운영 루프까지 공식 문서 기반 가이드"
+  },
+  {
+    "path": "02_codex_setting_sample_topic.md",
+    "title": "샘플 주제 적용 예시",
+    "description": "테스트 커버리지 개선을 Codex로 수행하는 예시"
+  },
+  {
+    "path": "03_codex_setting_overview.md",
+    "title": "Codex Setting 총괄 설명",
+    "description": "1주 운영 구조와 핵심 원칙 요약"
+  },
+  {
+    "path": "04_codex_workshop_final_deliverable.md",
+    "title": "Codex 실전 워크숍 최종 결과물",
+    "description": "강의에서 바로 사용할 완성본"
+  }
+]

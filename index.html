@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Codex Workshop Docs App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-shape bg-shape-left" aria-hidden="true"></div>
+    <div class="bg-shape bg-shape-right" aria-hidden="true"></div>
+
+    <div class="layout">
+      <aside class="sidebar" aria-label="문서 목록">
+        <div class="brand">
+          <p class="brand-eyebrow">Codex Lecture Kit</p>
+          <h1>Workshop Docs</h1>
+          <p class="brand-sub">Markdown 기반 강의 자료 앱</p>
+        </div>
+
+        <div class="sidebar-controls">
+          <label for="doc-search" class="visually-hidden">문서 검색</label>
+          <input id="doc-search" type="search" placeholder="문서 제목 검색" autocomplete="off" />
+        </div>
+
+        <nav id="doc-list" class="doc-list"></nav>
+      </aside>
+
+      <main class="main-panel">
+        <header class="panel-header">
+          <div>
+            <p id="doc-badge" class="doc-badge">선택된 문서 없음</p>
+            <h2 id="doc-title">문서를 선택하세요</h2>
+          </div>
+          <button id="open-raw" class="ghost-button" type="button" disabled>원문 보기</button>
+        </header>
+
+        <article id="doc-content" class="markdown-body" aria-live="polite">
+          <p class="placeholder">왼쪽 목록에서 문서를 선택하면 내용이 렌더링됩니다.</p>
+        </article>
+      </main>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
